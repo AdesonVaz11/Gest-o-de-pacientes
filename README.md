@@ -127,14 +127,6 @@ Após a instalação, você pode:
 
 Se encontrar algum problema, consulte a seção "Resolução de Problemas" no **[TUTORIAL.md](TUTORIAL.md)**.
 
-## 📝 Licença
-
-Este projeto é fornecido como está, sem garantias. Use livremente para fins educacionais e comerciais.
 
 ## 👨‍💻 Autor
-
-Desenvolvido como um sistema de gestão de pacientes.
-
----
-
-**Divirta-se com o seu sistema de Gestão de Pacientes!** 🎉
+EU kkk
